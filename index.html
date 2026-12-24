@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://script.google.com https://script.googleusercontent.com">
+<meta name="theme-color" content="#0B0D10">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.png">
+<title>Spike</title>
+<style>
+body{margin:0;padding:max(16px,env(safe-area-inset-top)) 16px 32px;background:#0B0D10;color:#F2F4F7;font:17px/1.4 -apple-system,system-ui,sans-serif}
+input,button{box-sizing:border-box;width:100%;min-height:48px;margin:6px 0;border-radius:12px;border:1px solid #626A78;background:#15181D;color:inherit;font:inherit;padding:0 12px}
+button{background:#D7FF3A;color:#0B0D10;border:0;font-weight:700}
+li{margin:4px 0;color:#9AA3AF}
+</style>
+</head>
+<body>
+<h1>Sync test</h1>
+<p id="status" role="status">Starting…</p>
+<form id="setup">
+<label>Web app URL<input id="url" type="url" autocomplete="off" required></label>
+<label>Secret<input id="secret" type="password" autocomplete="off" required></label>
+<button>Save setup</button>
+</form>
+<button id="add">Add dummy entry</button>
+<button id="sync">Sync now</button>
+<ul id="list"></ul>
+<script src="app.js"></script>
+</body>
+</html>
